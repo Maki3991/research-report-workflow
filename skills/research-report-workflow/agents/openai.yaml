@@ -1,0 +1,4 @@
+interface:
+  display_name: "research-report-workflow（研究报告工作流）"
+  short_description: "从原始要求到带脚注的研究报告，支持资料下载暂停与恢复"
+  default_prompt: "用 $research-report-workflow 按这份原始要求完成研究报告，并在选定资料需要我手动下载时暂停。"

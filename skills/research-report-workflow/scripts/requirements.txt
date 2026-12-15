@@ -1,0 +1,3 @@
+paper-qa[office]==2026.8.12
+openai>=2,<3
+python-dotenv>=1.2,<2

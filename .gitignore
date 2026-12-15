@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.paperqa/
+data-gym-cache/
+evals/
+findings/
+research-state.md
+report.md
+sources/
+sources.csv
+!/examples/sample-project/sources/
+!/examples/sample-project/sources.csv
